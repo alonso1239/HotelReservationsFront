@@ -355,3 +355,12 @@ La ruta raíz `/` redirige a `/room-types`.
 | `roomId` | Requerido |
 | `checkIn` | Requerido, no anterior a hoy |
 | `checkOut` | Requerido, posterior al check-in |
+
+<img width="1903" height="923" alt="image" src="https://github.com/user-attachments/assets/1cd1cc07-6dfa-4947-b8a1-084494327cb1" />
+
+<img width="665" height="507" alt="image" src="https://github.com/user-attachments/assets/68aeff94-3787-494d-a017-7f3758c9a053" />
+
+<img width="1919" height="917" alt="image" src="https://github.com/user-attachments/assets/1b587ae0-26dc-42c0-a33a-25b3c30b3afa" />
+
+<img width="1884" height="749" alt="image" src="https://github.com/user-attachments/assets/bf168616-31a9-4c8d-8f56-d0262c3c396d" />
+
