@@ -1,0 +1,48 @@
+<div class="page">
+
+  <app-form-card title="Registrar Tipo de Habitación">
+    <form [formGroup]="form" (ngSubmit)="onSubmit()" class="form">
+
+      <app-text-input
+        [control]="form.controls.name"
+        label="Nombre"
+        placeholder="Ej: Suite, Doble, Simple"
+        [errors]="{ maxlength: 'Máximo 20 caracteres' }" />
+
+      <app-text-input
+        [control]="form.controls.description"
+        label="Descripción"
+        placeholder="Descripción opcional"
+        [errors]="{ maxlength: 'Máximo 100 caracteres' }" />
+
+      <button mat-raised-button color="primary" type="submit" [disabled]="form.invalid">
+        <mat-icon>add</mat-icon>
+        Registrar
+      </button>
+
+    </form>
+  </app-form-card>
+
+  <app-table-card
+    title="Tipos de habitación registrados"
+    [loading]="roomTypesResource.isLoading()"
+    [empty]="!roomTypesResource.value()?.length"
+    emptyMessage="No hay tipos de habitación registrados.">
+
+    <app-data-table [dataSource]="roomTypesResource.value() ?? []" [columns]="displayedColumns">
+
+      <ng-container matColumnDef="name">
+        <th mat-header-cell *matHeaderCellDef>Nombre</th>
+        <td mat-cell *matCellDef="let t">{{ t.name }}</td>
+      </ng-container>
+
+      <ng-container matColumnDef="description">
+        <th mat-header-cell *matHeaderCellDef>Descripción</th>
+        <td mat-cell *matCellDef="let t">{{ t.description || '—' }}</td>
+      </ng-container>
+
+    </app-data-table>
+
+  </app-table-card>
+
+</div>
